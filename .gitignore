@@ -1,0 +1,22 @@
+# Local SSH identity and captured activity
+honeypot_host_key*
+*.pem
+*.key
+*.pub
+*.jsonl*
+*.log*
+*.csv
+*.pcap*
+*.cap
+*.zip
+
+# Python, local settings and editor backups
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+*.swp
+*.bak
+*~
